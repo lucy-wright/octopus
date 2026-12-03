@@ -14,9 +14,6 @@ plugins:
   - jemoji
   - jekyll-remote-theme
 platforms:
-  - name: GitHub
-    icon: <i class="fa-brands fa-github"></i>
-    link: https://github.com/lucy-wright
   - name: LinkedIn
     icon: <i class="fa-brands fa-linkedin"></i>
     link: https://www.linkedin.com/in/lucy-wright-659628211
@@ -38,7 +35,3 @@ navigation:
         link: ./index.html#presentations
       - name: Professional Awards
         link: ./index.html#awards
-      - name: CV
-        link: ./index.html#cv
-  - name: Conference Photos
-    link: ./conferences.html
